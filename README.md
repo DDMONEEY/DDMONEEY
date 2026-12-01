@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2ee59d&height=170&section=header&text=Devanildo&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Fundador%20%26%20CEO%20da%20Quorix%20Solutions&descSize=18&descAlignY=58&descAlign=50" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Devanildo · Fundador & CEO da Quorix Solutions" />
 
 <a href="https://quorix.com.br">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2EE59D&center=true&vCenter=true&width=620&lines=Sistemas+web+e+plataformas+SaaS;Automa%C3%A7%C3%A3o+de+processos+com+IA;Gest%C3%A3o+de+sinistros+e+seguros;Solu%C3%A7%C3%B5es+para+transportadoras" alt="Typing SVG" />
@@ -31,36 +31,21 @@ Sou fundador e CEO da **[Quorix Solutions](https://quorix.com.br)**, empresa de 
 
 ## 🏢 Quorix Solutions
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Empresa de tecnologia que constrói software sob medida e produtos próprios para pequenas e médias empresas: agentes de IA no WhatsApp, automação de processos, integrações e painéis de dados.
 
 ### 👁️ [eVigia](https://evigia.com.br)
-Produto próprio de **monitoramento dos computadores da empresa**: produtividade da equipe, bloqueio de pendrive, sites e programas, e alertas em tempo real.
 
-</td>
-<td width="50%" valign="top">
+Produto que **desenvolvo em sociedade com [Rodrigo MS](https://github.com/Rodrigomsdevs)**: monitoramento dos computadores da empresa, com produtividade da equipe, bloqueio de pendrive, sites e programas, e alertas em tempo real.
 
-### 💬 [RodFlow](https://rodflow.com.br/)
-CRM que reúne o pipeline de vendas e o atendimento por WhatsApp, Instagram e Facebook.
+### 🤝 Parceiros
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Sistemas do meu sócio [Rodrigo MS](https://github.com/Rodrigomsdevs) que fazem parte do ecossistema oferecido pela Quorix:
 
-### 🎧 [RodTicket](https://rodticket.com/)
-Atendimentos de WhatsApp, Instagram, Facebook e Telegram organizados em uma única tela para a equipe.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎯 [BrasilLead](https://brasillead.com.br/)
-Prospecção B2B por segmento, CNAE, cidade e porte, com listas exportáveis ou integradas.
-
-</td>
-</tr>
-</table>
+| Sistema | Para quê |
+|---|---|
+| 💬 [RodFlow](https://rodflow.com.br/) | CRM com pipeline de vendas e atendimento por WhatsApp, Instagram e Facebook |
+| 🎧 [RodTicket](https://rodticket.com/) | Atendimentos de WhatsApp, Instagram, Facebook e Telegram em uma única tela |
+| 🎯 [BrasilLead](https://brasillead.com.br/) | Prospecção B2B por segmento, CNAE, cidade e porte |
 
 ---
 
@@ -138,6 +123,6 @@ Prospecção B2B por segmento, CNAE, cidade e porte, com listas exportáveis ou 
 
 *"Tecnologia boa é a que some no dia a dia e deixa o resultado aparecer."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ee59d,100:0b1220&height=100&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
