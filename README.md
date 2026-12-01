@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Devanildo · Fundador & CEO da Quorix Solutions" />
+<img src="./assets/header.svg" width="100%" alt="Devanildo Dias · Head de Sinistros, Dev Full Stack e CEO da Quorix Solutions" />
 
 <a href="https://quorix.com.br">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2EE59D&center=true&vCenter=true&width=620&lines=Sistemas+web+e+plataformas+SaaS;Automa%C3%A7%C3%A3o+de+processos+com+IA;Gest%C3%A3o+de+sinistros+e+seguros;Solu%C3%A7%C3%B5es+para+transportadoras" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2EE59D&center=true&vCenter=true&width=620&lines=Especialista+em+sinistros+que+programa;Head+de+Sinistros+%C2%B7+RCTR-C+%C2%B7+RC-DC+%C2%B7+RC-V;Sistemas+web%2C+SaaS+e+IA;Tecnologia+para+seguros+e+transportadoras"  alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,7 +19,9 @@
 
 ## 🚀 Sobre mim
 
-Sou fundador e CEO da **[Quorix Solutions](https://quorix.com.br)**, empresa de tecnologia de Maringá-PR. Desenvolvo sistemas web, plataformas SaaS e automações com inteligência artificial para empresas, de ponta a ponta: entendo o processo, desenho a solução e coloco o produto em produção.
+Sou **especialista em sinistros que programa**. De um lado, sou **Head de Sinistros na Brado Seguros**, especialista em seguro de transporte (**RCTR-C, RC-DC e RC-V**). Do outro, sou **dev full stack** e fundador e CEO da **[Quorix Solutions](https://quorix.com.br)**, empresa de tecnologia de Maringá-PR.
+
+Juntei os dois mundos: desenvolvo sistemas web, plataformas SaaS e automações com IA, inclusive para o próprio setor de seguros, de ponta a ponta, do processo ao produto em produção.
 
 - 🛡️ Sistemas para **seguros e gestão de sinistros**
 - 🚚 Plataformas para **transportadoras e corretoras**
@@ -116,7 +118,9 @@ Sistemas do meu sócio [Rodrigo MS](https://github.com/Rodrigomsdevs) que fazem 
 
 [![Site](https://img.shields.io/badge/quorix.com.br-0b1220?style=for-the-badge&logo=googlechrome&logoColor=2ee59d)](https://quorix.com.br)
 [![E-mail](https://img.shields.io/badge/E--mail-0b1220?style=for-the-badge&logo=gmail&logoColor=2ee59d)](mailto:quorix.solutions@quorix.com.br)
-[![Instagram](https://img.shields.io/badge/Instagram-0b1220?style=for-the-badge&logo=instagram&logoColor=2ee59d)](https://www.instagram.com/quorix.solutions/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=2ee59d)](https://www.linkedin.com/in/devanildo-dias-278110292/)
+[![Instagram](https://img.shields.io/badge/Instagram-0b1220?style=for-the-badge&logo=instagram&logoColor=2ee59d)](https://www.instagram.com/ddmoneeey/)
+[![Carrd](https://img.shields.io/badge/devanildo.carrd.co-0b1220?style=for-the-badge&logo=carrd&logoColor=2ee59d)](https://devanildo.carrd.co)
 [![eVigia](https://img.shields.io/badge/evigia.com.br-0b1220?style=for-the-badge&logo=googlechrome&logoColor=2ee59d)](https://evigia.com.br)
 
 <br/>
